@@ -1,0 +1,14 @@
+r1 Library AirConditioner r1AcOne Library.r1AcOne Tex 20 
+r1 Library AirConditioner r1AcTwo Library.r1AcOne Tex 18 
+r1 Library RoomLighting r1LightOne Library.r1LightOne Brights 90 
+r1 Library RoomLighting r1LightTwo Library.r1LightTwo Lumos 100 
+r1 Library RoomLighting r1LightThree Library.r1LightThree Brights 100 
+r1 Library Projector r1ProjectorOne Library.r1ProjectorOne Kings HDMI 100
+r1 Library DoorLock r1DoorLockOne Library.r1DoorLockOne Little.Things 1 Zander
+r1 Library DoorLock r1DoorLockTwo Library.r1DoorLockTwo Little.Things 0 Cage
+r1 Library SecurityCamera r1CamOne Library.r1CamOne Little.Things 1080p mains
+r1 Library SecurityCamera r1CamTwo Library.r1CamTwo Little.Things 4k battery+solar
+r2 Lecture_Room_1 SecurityCamera lr1CamOne Lecture_Room_1.lr1CamOne Little.Things 720p battery
+r2 Lecture_Room_1 SecurityCamera lr1CamTwo Lecture_Room_1.lr1CamTwo Little.Things 4k battery+solar
+r2 Lecture_Room_1 RoomLighting lr1LightOne Lecture_Room_1.lr1LightOne Lumos 100 
+r2 Lecture_Room_2 NoDevices
